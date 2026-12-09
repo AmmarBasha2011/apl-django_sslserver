@@ -1,20 +1,20 @@
 {
-  "name": "django_sslserver",
-  "package": "django-sslserver",
-  "version": "1.0.0",
-  "title": "مكتبة django_sslserver — مكتبة sslserver للغة APL للغة APL",
-  "description": "مكتبة sslserver للغة APL. كلمات عربية للغة APL تلف حزمة sslserver.",
-  "entry": "django_sslserver_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-sslserver"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_sslserver"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_sslserver"
+ "name": "django_sslserver",
+ "package": "django-sslserver",
+ "version": "1.0.0",
+ "title": "مكتبة django_sslserver للغة APL",
+ "description": "مكتبة sslserver للغة APL. كلمات عربية للغة APL تلف حزمة sslserver.",
+ "entry": "django_sslserver_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-sslserver"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_sslserver"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_sslserver"
 }
